@@ -1,13 +1,10 @@
 # Modules
 # Modules is a .py files which has the function, class, statements that can be used in another .py file using import key.
 
-# import two
-# print("Done")
-# import two
-# print(two.add(10, 20))
-# print(two.sub(20, 5))
-# print(two.pi)
-
+import two, three
+print("Done")
+print(two.pi)
+print(two.add(1,2))
 
 # from two import add
 # from two import sub

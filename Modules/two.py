@@ -4,12 +4,13 @@
 # name()
 
 
-# def add(a, b):
-#     return a + b
-#     print("2 executed")
-# def sub(a, b):
-#     return a - b
-# pi = 3.14
+def add(a, b):
+    print("2 executed")
+    return a + b
+def sub(a, b):
+    return a - b
+pi = 3.14
+print("two.py executed")
 
 
 
