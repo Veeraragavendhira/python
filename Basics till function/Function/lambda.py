@@ -94,3 +94,8 @@
 # age = 17
 # assert age >= 18, "Age is not more than 18"
 # print("Eligible")
+
+
+
+
+lambda a : a * a
