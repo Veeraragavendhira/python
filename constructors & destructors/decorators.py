@@ -9,3 +9,6 @@ def display():
     print("Welcome")
 display()
 decorator(10)
+
+
+__init__

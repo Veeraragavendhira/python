@@ -1,15 +1,16 @@
 # open
 # file = open("newone.txt")
-
+# print(file)
 
 # write
 # file = open("newone.txt", "w")
-# file.write("Spider Man")
+# file.write("Pooraniiii is a bad girl")
 # file.close()
 
 
 # read
-# file = open("newone.txt", "r")
+# file = open("newone.txt", "r+")
+# file.write("Pooraniiii is a Good girl")
 # print(file.read())
 # file.close()
 
@@ -22,5 +23,5 @@
 
 
 
-file = open("thiyagu12.txt", "x")
+file = open("thiyagu123.txt", "x")
 file.close()
